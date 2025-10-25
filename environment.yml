@@ -1,0 +1,11 @@
+name: ni-foam-env
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pyvista
+  - pyvistaqt
+  - vtk
+  - numpy
+  - jupyterlab
+  - ipywidgets
